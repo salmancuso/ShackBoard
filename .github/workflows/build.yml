@@ -38,10 +38,13 @@ jobs:
         uses: actions/cache@v4
         with:
           path: ~/.platformio
-          key: pio-${{ runner.os }}-${{ hashFiles('platformio.ini', 'sdkconfig.defaults') }}
+          key: pio-6.1.19-${{ runner.os }}-${{ hashFiles('platformio.ini', 'sdkconfig.defaults') }}
 
+      # CHANGED 2026-12-16: pinned to the version that builds on the Mac. The newest PlatformIO pulls SCons 4.11,
+      # which dropped SCons.Tool.FortranCommon, and the pioarduino 55.03.37 platform still imports it.
+      # Bump this only together with the platform in platformio.ini, and check a build.
       - name: Install PlatformIO
-        run: pip install --upgrade platformio
+        run: pip install "platformio==6.1.19"
 
       - name: Build the firmware
         run: pio run -e waveshare-7b
