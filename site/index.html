@@ -1,0 +1,59 @@
+<!doctype html>
+<!-- ShackBoard web installer. Built and published by .github/workflows/build.yml; @VERSION@ is filled in there. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ShackBoard installer</title>
+  <script type="module" src="https://unpkg.com/esp-web-tools@10/dist/web/install-button.js?module"></script>
+  <style>
+    :root { color-scheme: dark; }
+    body { margin: 0; background: #090d12; color: #e4ecf3; font: 17px/1.5 system-ui, sans-serif; }
+    main { max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; }
+    h1 { margin: 0 0 4px; font-size: 34px; }
+    .sub { color: #7e8e9e; margin: 0 0 24px; }
+    img { width: 100%; border-radius: 8px; border: 1px solid #223040; }
+    .card { background: #121923; border: 1px solid #223040; border-radius: 10px; padding: 20px; margin: 24px 0; }
+    ol { padding-left: 22px; }
+    li { margin: 6px 0; }
+    code { background: #1c2530; padding: 1px 6px; border-radius: 4px; }
+    a { color: #56c4f8; }
+    .warn { color: #f0b430; }
+    esp-web-install-button button { font-size: 18px; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>ShackBoard</h1>
+  <p class="sub">Which HF bands are open right now, on a 7" wall display. Firmware @VERSION@.</p>
+  <img src="board.png" alt="The ShackBoard screen: band table, solar conditions, weather and the greyline map">
+
+  <div class="card">
+    <h2>Install</h2>
+    <ol>
+      <li>You need a <b>Waveshare ESP32-S3-Touch-LCD-7B</b> (1024 x 600) and a USB-C data cable.</li>
+      <li>Use <b>Chrome or Edge</b> on a computer (they can talk to USB devices; Safari and Firefox cannot).</li>
+      <li>Plug the board in, press the button, and pick the board's port from the list.</li>
+    </ol>
+    <esp-web-install-button manifest="manifest.json">
+      <span slot="unsupported" class="warn">This browser cannot install firmware. Open this page in Chrome or Edge on a computer.</span>
+      <span slot="not-allowed" class="warn">The page must be opened over https.</span>
+    </esp-web-install-button>
+    <p>A first install should erase the board (the installer asks). Updating later? You can skip the erase to keep
+      your settings, or upload the release's <code>.bin</code> on the board's own settings page instead.</p>
+  </div>
+
+  <div class="card">
+    <h2>First start</h2>
+    <ol>
+      <li>The screen shows a Wi-Fi name like <code>ShackBoard-1A2B</code>. Join it from your phone.</li>
+      <li>Open <code>http://172.30.0.1</code> and fill in your callsign, Wi-Fi, location and time zone.</li>
+      <li>Save. The board restarts, joins your Wi-Fi, and shows its own address on the SETUP card.</li>
+    </ol>
+  </div>
+
+  <p>Source, hardware notes and the 3D printed stand: see the project on
+    <a href="https://github.com/@REPO@">GitHub</a>.</p>
+</main>
+</body>
+</html>

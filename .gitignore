@@ -1,0 +1,17 @@
+# ShackBoard: what stays on your computer and never goes to GitHub.  (ADDED 2026-12-16)
+# Build output
+.pio/
+build/
+# Dated backups made while editing (they include older notes with home details)
+backups/
+# Rendered previews (sh test/preview.sh); the README's pictures live in docs/images/
+test/out/
+# Samples fetched by the tools (the tests use their own copies in test/data/)
+docs/solar/
+docs/nws/
+docs/psk/.last-request
+# Editors and the Mac
+.DS_Store
+.vscode/
+__pycache__/
+*.pyc

@@ -1,0 +1,561 @@
+{
+    "@context": [
+        "https://geojson.org/geojson-ld/geojson-context.jsonld",
+        {
+            "@version": "1.1",
+            "wx": "https://api.weather.gov/ontology#",
+            "@vocab": "https://api.weather.gov/ontology#"
+        }
+    ],
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.913b2fae6ba170c17a7bdb34dbabe8e06713acce.001.1",
+            "type": "Feature",
+            "geometry": null,
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.913b2fae6ba170c17a7bdb34dbabe8e06713acce.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.913b2fae6ba170c17a7bdb34dbabe8e06713acce.001.1",
+                "areaDesc": "San Francisco; Coastal North Bay Including Point Reyes National Seashore; San Francisco Peninsula Coast; Northern Monterey Bay; Southern Monterey Bay and Big Sur Coast",
+                "geocode": {
+                    "SAME": [
+                        "006075",
+                        "006041",
+                        "006097",
+                        "006081",
+                        "006087",
+                        "006053"
+                    ],
+                    "UGC": [
+                        "CAZ006",
+                        "CAZ505",
+                        "CAZ509",
+                        "CAZ529",
+                        "CAZ530"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/forecast/CAZ006",
+                    "https://api.weather.gov/zones/forecast/CAZ505",
+                    "https://api.weather.gov/zones/forecast/CAZ509",
+                    "https://api.weather.gov/zones/forecast/CAZ529",
+                    "https://api.weather.gov/zones/forecast/CAZ530"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.96ed737202302e47a173b4f8b517f8dbbaf2c4b0.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.96ed737202302e47a173b4f8b517f8dbbaf2c4b0.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-12-14T21:20:00-08:00"
+                    }
+                ],
+                "sent": "2026-12-15T14:13:00-08:00",
+                "effective": "2026-12-15T14:13:00-08:00",
+                "onset": "2026-12-15T14:13:00-08:00",
+                "expires": "2026-12-16T05:00:00-08:00",
+                "ends": "2026-12-17T06:00:00-08:00",
+                "status": "Actual",
+                "messageType": "Update",
+                "category": "Met",
+                "severity": "Moderate",
+                "certainty": "Likely",
+                "urgency": "Expected",
+                "event": "Beach Hazards Statement",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS San Francisco CA",
+                "headline": "Beach Hazards Statement issued December 15 at 2:13PM PST until December 17 at 6:00AM PST by NWS San Francisco CA",
+                "description": "* WHAT...An increased risk for sneaker waves and strong rip\ncurrents with breaking waves of 10 to 15 ft expected.\n\n* WHERE...Pacific Coast Beaches.\n\n* WHEN...Through late Wednesday night.\n\n* IMPACTS...Waves can sweep across the shoreline without\nwarning, pulling people into the sea from beaches, jetties,\nand rocks.",
+                "instruction": "Stay off of jetties, piers, rocks, and other waterside\ninfrastructure. Remain out of the water to avoid hazardous surf\nand NEVER turn your back on the ocean. Monitor local weather,\nsurf and tide forecasts at www.weather.gov/mtr.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "CFWMTR"
+                    ],
+                    "WMOidentifier": [
+                        "WHUS46 KMTR 152213"
+                    ],
+                    "NWSheadline": [
+                        "BEACH HAZARDS STATEMENT REMAINS IN EFFECT THROUGH LATE WEDNESDAY NIGHT"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "VTEC": [
+                        "/O.CON.KMTR.BH.S.0030.000000T0000Z-261217T1400Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-17T06:00:00-08:00"
+                    ],
+                    "expiredReferences": [
+                        "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.17d1da75a7282ed304b72b01cd6b9b8341c171e4.001.1,2026-12-14T02:44:00-08:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.4fbc17a9ab455eb558ca34717f2203926af04972.001.1,2026-12-13T12:22:00-08:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "NWS"
+                    ],
+                    "NationalWeatherService": [
+                        "BHS"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1fed62211a92c75f7af81b74c0722a5d4332dbc6.001.1",
+            "type": "Feature",
+            "geometry": null,
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1fed62211a92c75f7af81b74c0722a5d4332dbc6.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.1fed62211a92c75f7af81b74c0722a5d4332dbc6.001.1",
+                "areaDesc": "Lake Havasu and Fort Mohave; Lake Mohave - AZ side; San Bernardino County-Upper Colorado River Valley; Lake Mohave - NV side",
+                "geocode": {
+                    "SAME": [
+                        "004015",
+                        "006071",
+                        "032003"
+                    ],
+                    "UGC": [
+                        "AZZ002",
+                        "AZZ571",
+                        "CAZ527",
+                        "NVZ026"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/forecast/AZZ002",
+                    "https://api.weather.gov/zones/forecast/AZZ571",
+                    "https://api.weather.gov/zones/forecast/CAZ527",
+                    "https://api.weather.gov/zones/forecast/NVZ026"
+                ],
+                "references": [],
+                "sent": "2026-12-15T11:13:00-08:00",
+                "effective": "2026-12-15T11:13:00-08:00",
+                "onset": "2026-12-16T07:00:00-08:00",
+                "expires": "2026-12-16T04:00:00-08:00",
+                "ends": "2026-12-16T17:00:00-08:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Moderate",
+                "certainty": "Likely",
+                "urgency": "Expected",
+                "event": "Lake Wind Advisory",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Las Vegas NV",
+                "headline": "Lake Wind Advisory issued December 15 at 11:13AM PST until December 16 at 5:00PM PST by NWS Las Vegas NV",
+                "description": "* WHAT...North winds 20 to 30 mph with gusts up to 45 mph expected.\n\n* WHERE...Lake Mohave, and Lower Colorado River Valley / Lake Havasu.\n\n* WHEN...From 7 AM PST /8 AM MST/ to 5 PM PST /6 PM MST/ Wednesday.\n\n* IMPACTS...Strong winds and rough waves on area lakes will create\nhazardous conditions for small craft.",
+                "instruction": "Winds this strong can make driving difficult, especially for high\nprofile vehicles. Use extra caution.",
+                "response": "Execute",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "NPWVEF"
+                    ],
+                    "WMOidentifier": [
+                        "WWUS75 KVEF 151913"
+                    ],
+                    "NWSheadline": [
+                        "LAKE WIND ADVISORY IN EFFECT FROM 7 AM PST /8 AM MST/ TO 5 PM PST /6 PM MST/ WEDNESDAY"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KVEF.LW.Y.0012.261216T1500Z-261217T0100Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-16T17:00:00-08:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "NWS"
+                    ],
+                    "NationalWeatherService": [
+                        "LWY"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6c6def499caa00edc616f4ca808df566d595cb8b.001.1",
+            "type": "Feature",
+            "geometry": null,
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6c6def499caa00edc616f4ca808df566d595cb8b.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.6c6def499caa00edc616f4ca808df566d595cb8b.001.1",
+                "areaDesc": "Los Banos - Dos Palos; Merced - Madera - Mendota; Planada - Le Grand - Snelling; West Side of Fresno and Kings Counties; Caruthers - San Joaquin - Selma; Fresno-Clovis; Buttonwillow - Lost Hills - I5; Delano-Wasco-Shafter; Hanford - Corcoran - Lemoore; Visalia - Porterville - Reedley; Bakersfield; Southeast San Joaquin Valley; South End San Joaquin Valley",
+                "geocode": {
+                    "SAME": [
+                        "006019",
+                        "006047",
+                        "006039",
+                        "006043",
+                        "006031",
+                        "006107",
+                        "006029"
+                    ],
+                    "UGC": [
+                        "CAZ301",
+                        "CAZ302",
+                        "CAZ303",
+                        "CAZ305",
+                        "CAZ306",
+                        "CAZ307",
+                        "CAZ309",
+                        "CAZ310",
+                        "CAZ311",
+                        "CAZ312",
+                        "CAZ314",
+                        "CAZ315",
+                        "CAZ316"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/forecast/CAZ301",
+                    "https://api.weather.gov/zones/forecast/CAZ302",
+                    "https://api.weather.gov/zones/forecast/CAZ303",
+                    "https://api.weather.gov/zones/forecast/CAZ305",
+                    "https://api.weather.gov/zones/forecast/CAZ306",
+                    "https://api.weather.gov/zones/forecast/CAZ307",
+                    "https://api.weather.gov/zones/forecast/CAZ309",
+                    "https://api.weather.gov/zones/forecast/CAZ310",
+                    "https://api.weather.gov/zones/forecast/CAZ311",
+                    "https://api.weather.gov/zones/forecast/CAZ312",
+                    "https://api.weather.gov/zones/forecast/CAZ314",
+                    "https://api.weather.gov/zones/forecast/CAZ315",
+                    "https://api.weather.gov/zones/forecast/CAZ316"
+                ],
+                "references": [],
+                "sent": "2026-12-15T09:59:00-08:00",
+                "effective": "2026-12-15T09:59:00-08:00",
+                "onset": "2026-12-16T00:00:00-08:00",
+                "expires": "2026-12-15T18:00:00-08:00",
+                "ends": "2026-12-19T11:00:00-08:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Moderate",
+                "certainty": "Likely",
+                "urgency": "Expected",
+                "event": "Dense Fog Advisory",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Hanford CA",
+                "headline": "Dense Fog Advisory issued December 15 at 9:59AM PST until December 19 at 11:00AM PST by NWS Hanford CA",
+                "description": "* WHAT...Visibility one quarter mile or less in dense fog.\n\n* WHERE...San Joaquin Valley.\n\n* WHEN...Starting tonight, persisting from Midnight through 11AM PST\neach morning until Saturday.\n\n* IMPACTS...Low visibility could make driving conditions hazardous.\n\n* ADDITIONAL DETAILS...Highways impacted include (but are not limited\nto) Interstate 5, and State Routes 41, 43, 46, 58, 99, 140, 152,\n168, 180, 190, and 198.",
+                "instruction": "If driving, slow down, use your headlights, and leave plenty of\ndistance ahead of you.",
+                "response": "Execute",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "NPWHNX"
+                    ],
+                    "WMOidentifier": [
+                        "WWUS76 KHNX 151759"
+                    ],
+                    "NWSheadline": [
+                        "DENSE FOG ADVISORY IN EFFECT FROM MIDNIGHT TONIGHT TO 11 AM PST SATURDAY"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KHNX.FG.Y.0062.261216T0800Z-261219T1900Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-19T11:00:00-08:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "NWS"
+                    ],
+                    "NationalWeatherService": [
+                        "FGY"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ac581040780ed2a055f0d9d22fc2691f84d97b68.001.3",
+            "type": "Feature",
+            "geometry": null,
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ac581040780ed2a055f0d9d22fc2691f84d97b68.001.3",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.ac581040780ed2a055f0d9d22fc2691f84d97b68.001.3",
+                "areaDesc": "North Bay Interior Valleys; East Bay Interior Valleys; Southern Salinas Valley/Arroyo Seco and Lake San Antonio",
+                "geocode": {
+                    "SAME": [
+                        "006041",
+                        "006055",
+                        "006097",
+                        "006001",
+                        "006013",
+                        "006053"
+                    ],
+                    "UGC": [
+                        "CAZ506",
+                        "CAZ510",
+                        "CAZ516"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/forecast/CAZ506",
+                    "https://api.weather.gov/zones/forecast/CAZ510",
+                    "https://api.weather.gov/zones/forecast/CAZ516"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a21dae484037ed7fd2e854d09c01b8ea23619a94.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.a21dae484037ed7fd2e854d09c01b8ea23619a94.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-12-14T11:08:00-08:00"
+                    }
+                ],
+                "sent": "2026-12-15T08:53:00-08:00",
+                "effective": "2026-12-15T08:53:00-08:00",
+                "onset": "2026-12-15T23:00:00-08:00",
+                "expires": "2026-12-15T22:00:00-08:00",
+                "ends": "2026-12-16T09:00:00-08:00",
+                "status": "Actual",
+                "messageType": "Update",
+                "category": "Met",
+                "severity": "Moderate",
+                "certainty": "Likely",
+                "urgency": "Expected",
+                "event": "Cold Weather Advisory",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS San Francisco CA",
+                "headline": "Cold Weather Advisory issued December 15 at 8:53AM PST until December 16 at 9:00AM PST by NWS San Francisco CA",
+                "description": "* WHAT...Temperatures in the low to mid 30s are expected across\ninterior valleys.\n\n* WHERE...Southern Salinas Valley/Arroyo Seco and Lake San Antonio,\nEast Bay Interior Valleys, and North Bay Interior Valleys.\n\n* WHEN...For the first Cold Weather Advisory, from 11 PM this evening\nto 9 AM PST Wednesday. For the second Cold Weather Advisory, from\n11 PM Wednesday to 9 AM PST Thursday.\n\n* IMPACTS...Cold conditions will be hazardous, especially for\nvulnerable populations. Prolonged exposure will lead to hypothermia\nfor people and animals.",
+                "instruction": "Ensure portable heaters are working properly and are used correctly\nto avoid sparking a fire indoors. Do not use generators or grills\ninside as carbon monoxide poisoning can result.\n\nCheck with your local, city, or county officials for information on\navailable warming centers.\n\nBe sure to dress in layers if outdoors. Make sure that pets and\nlivestock have adequate food, unfrozen water, and warmth. Cover or\ntend to sensitive crops, plants, and vegetation.",
+                "response": "Prepare",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "NPWMTR"
+                    ],
+                    "WMOidentifier": [
+                        "WWUS76 KMTR 151653"
+                    ],
+                    "NWSheadline": [
+                        "COLD WEATHER ADVISORY WILL EXPIRE AT 9 AM PST THIS MORNING... ...COLD WEATHER ADVISORY IN EFFECT FROM 11 PM WEDNESDAY TO 9 AM PST THURSDAY... ...COLD WEATHER ADVISORY REMAINS IN EFFECT FROM 11 PM THIS EVENING TO 9 AM PST WEDNESDAY"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "VTEC": [
+                        "/O.CON.KMTR.CW.Y.0020.261216T0700Z-261216T1700Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-16T09:00:00-08:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "NWS"
+                    ],
+                    "NationalWeatherService": [
+                        "CWY"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ac581040780ed2a055f0d9d22fc2691f84d97b68.002.1",
+            "type": "Feature",
+            "geometry": null,
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ac581040780ed2a055f0d9d22fc2691f84d97b68.002.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.ac581040780ed2a055f0d9d22fc2691f84d97b68.002.1",
+                "areaDesc": "Santa Clara Valley Including San Jose; Northern Salinas Valley/Hollister Valley and Carmel Valley",
+                "geocode": {
+                    "SAME": [
+                        "006085",
+                        "006053",
+                        "006069"
+                    ],
+                    "UGC": [
+                        "CAZ513",
+                        "CAZ528"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/forecast/CAZ513",
+                    "https://api.weather.gov/zones/forecast/CAZ528"
+                ],
+                "references": [],
+                "sent": "2026-12-15T08:53:00-08:00",
+                "effective": "2026-12-15T08:53:00-08:00",
+                "onset": "2026-12-15T23:00:00-08:00",
+                "expires": "2026-12-15T22:00:00-08:00",
+                "ends": "2026-12-16T09:00:00-08:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Moderate",
+                "certainty": "Likely",
+                "urgency": "Expected",
+                "event": "Cold Weather Advisory",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS San Francisco CA",
+                "headline": "Cold Weather Advisory issued December 15 at 8:53AM PST until December 16 at 9:00AM PST by NWS San Francisco CA",
+                "description": "* WHAT...Temperatures in the mid to upper 30s are expected across\ninterior valleys.\n\n* WHERE...The Santa Clara Valley, and Northern Salinas\nValley/Hollister Valley and Carmel Valley.\n\n* WHEN...From 11 PM this evening to 9 AM PST Wednesday.\n\n* IMPACTS...Cold conditions will be hazardous, especially for\nvulnerable populations. Prolonged exposure will lead to hypothermia\nfor people and animals.",
+                "instruction": "Ensure portable heaters are working properly and are used correctly\nto avoid sparking a fire indoors. Do not use generators or grills\ninside as carbon monoxide poisoning can result.\n\nCheck with your local, city, or county officials for information on\navailable warming centers.\n\nBe sure to dress in layers if outdoors. Make sure that pets and\nlivestock have adequate food, unfrozen water, and warmth. Cover or\ntend to sensitive crops, plants, and vegetation.",
+                "response": "Prepare",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "NPWMTR"
+                    ],
+                    "WMOidentifier": [
+                        "WWUS76 KMTR 151653"
+                    ],
+                    "NWSheadline": [
+                        "COLD WEATHER ADVISORY IN EFFECT FROM 11 PM THIS EVENING TO 9 AM PST WEDNESDAY"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "VTEC": [
+                        "/O.EXA.KMTR.CW.Y.0020.261216T0700Z-261216T1700Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-16T09:00:00-08:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "NWS"
+                    ],
+                    "NationalWeatherService": [
+                        "CWY"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ac581040780ed2a055f0d9d22fc2691f84d97b68.001.2",
+            "type": "Feature",
+            "geometry": null,
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ac581040780ed2a055f0d9d22fc2691f84d97b68.001.2",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.ac581040780ed2a055f0d9d22fc2691f84d97b68.001.2",
+                "areaDesc": "North Bay Interior Valleys; East Bay Interior Valleys; Southern Salinas Valley/Arroyo Seco and Lake San Antonio",
+                "geocode": {
+                    "SAME": [
+                        "006041",
+                        "006055",
+                        "006097",
+                        "006001",
+                        "006013",
+                        "006053"
+                    ],
+                    "UGC": [
+                        "CAZ506",
+                        "CAZ510",
+                        "CAZ516"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/forecast/CAZ506",
+                    "https://api.weather.gov/zones/forecast/CAZ510",
+                    "https://api.weather.gov/zones/forecast/CAZ516"
+                ],
+                "references": [],
+                "sent": "2026-12-15T08:53:00-08:00",
+                "effective": "2026-12-15T08:53:00-08:00",
+                "onset": "2026-12-16T23:00:00-08:00",
+                "expires": "2026-12-15T22:00:00-08:00",
+                "ends": "2026-12-17T09:00:00-08:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Moderate",
+                "certainty": "Likely",
+                "urgency": "Expected",
+                "event": "Cold Weather Advisory",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS San Francisco CA",
+                "headline": "Cold Weather Advisory issued December 15 at 8:53AM PST until December 17 at 9:00AM PST by NWS San Francisco CA",
+                "description": "* WHAT...Temperatures in the low to mid 30s are expected across\ninterior valleys.\n\n* WHERE...Southern Salinas Valley/Arroyo Seco and Lake San Antonio,\nEast Bay Interior Valleys, and North Bay Interior Valleys.\n\n* WHEN...For the first Cold Weather Advisory, from 11 PM this evening\nto 9 AM PST Wednesday. For the second Cold Weather Advisory, from\n11 PM Wednesday to 9 AM PST Thursday.\n\n* IMPACTS...Cold conditions will be hazardous, especially for\nvulnerable populations. Prolonged exposure will lead to hypothermia\nfor people and animals.",
+                "instruction": "Ensure portable heaters are working properly and are used correctly\nto avoid sparking a fire indoors. Do not use generators or grills\ninside as carbon monoxide poisoning can result.\n\nCheck with your local, city, or county officials for information on\navailable warming centers.\n\nBe sure to dress in layers if outdoors. Make sure that pets and\nlivestock have adequate food, unfrozen water, and warmth. Cover or\ntend to sensitive crops, plants, and vegetation.",
+                "response": "Prepare",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "NPWMTR"
+                    ],
+                    "WMOidentifier": [
+                        "WWUS76 KMTR 151653"
+                    ],
+                    "NWSheadline": [
+                        "COLD WEATHER ADVISORY WILL EXPIRE AT 9 AM PST THIS MORNING... ...COLD WEATHER ADVISORY IN EFFECT FROM 11 PM WEDNESDAY TO 9 AM PST THURSDAY... ...COLD WEATHER ADVISORY REMAINS IN EFFECT FROM 11 PM THIS EVENING TO 9 AM PST WEDNESDAY"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KMTR.CW.Y.0021.261217T0700Z-261217T1700Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-17T09:00:00-08:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "NWS"
+                    ],
+                    "NationalWeatherService": [
+                        "CWY"
+                    ]
+                }
+            }
+        }
+    ],
+    "title": "Current watches, warnings, and advisories for California",
+    "updated": "2026-12-15T22:19:30+00:00"
+}

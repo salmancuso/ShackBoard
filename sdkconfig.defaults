@@ -1,0 +1,58 @@
+# ---- chip / flash ----
+CONFIG_IDF_TARGET="esp32s3"
+CONFIG_ESP_DEFAULT_CPU_FREQ_MHZ_240=y
+CONFIG_ESPTOOLPY_FLASHMODE_QIO=y
+CONFIG_ESPTOOLPY_FLASHFREQ_120M=y
+CONFIG_ESPTOOLPY_FLASHSIZE_16MB=y
+CONFIG_PARTITION_TABLE_CUSTOM=y
+CONFIG_PARTITION_TABLE_CUSTOM_FILENAME="partitions.csv"
+CONFIG_FREERTOS_HZ=1000
+CONFIG_ESP_MAIN_TASK_STACK_SIZE=8192
+
+# ---- PSRAM: 8 MB octal at 120 MHz ----
+# The panel streams 37 MB/s out of PSRAM; at 80 MHz it runs short of bandwidth
+# and the image jumps. 120 MHz (flash too, since code runs from there) is what
+# esp32flight and the ESPHome builds use on this board. 120 MHz octal is marked
+# experimental in ESP-IDF, hence the flag.
+CONFIG_IDF_EXPERIMENTAL_FEATURES=y
+CONFIG_SPIRAM=y
+CONFIG_SPIRAM_MODE_OCT=y
+CONFIG_SPIRAM_SPEED_120M=y
+# Leave temperature-based timing tuning OFF: it only supports GigaDevice/XMC
+# flash, and on other flash chips it aborts at boot (endless reboot).
+# CONFIG_SPIRAM_TIMING_TUNING_POINT_VIA_TEMPERATURE_SENSOR is not set
+# Flash above 80 MHz: use the chip's standard high-performance mode, without the
+# dummy-cycle variant (already off by default in ESP-IDF 5.5; this just says so).
+CONFIG_SPI_FLASH_HPM_DC_DISABLE=y
+# Run code and constants from PSRAM so flash writes (settings, OTA) never
+# stall the display DMA. Costs PSRAM equal to the app size (~1 MB here).
+CONFIG_SPIRAM_XIP_FROM_PSRAM=y
+# Anything >= 4 KB goes to PSRAM automatically; small, hot data stays internal.
+CONFIG_SPIRAM_USE_MALLOC=y
+CONFIG_SPIRAM_MALLOC_ALWAYSINTERNAL=4096
+CONFIG_SPIRAM_MALLOC_RESERVE_INTERNAL=49152
+CONFIG_SPIRAM_TRY_ALLOCATE_WIFI_LWIP=y
+CONFIG_ESP32S3_DATA_CACHE_LINE_64B=y
+
+# ---- display ----
+CONFIG_LCD_RGB_ISR_IRAM_SAFE=y
+CONFIG_GDMA_ISR_IRAM_SAFE=y
+CONFIG_LCD_RGB_RESTART_IN_VSYNC=y
+
+# ---- TLS: all mbedTLS buffers in PSRAM, sized on demand ----
+# This is the internal-RAM pressure that broke downloads in the other firmware.
+CONFIG_MBEDTLS_EXTERNAL_MEM_ALLOC=y
+CONFIG_MBEDTLS_DYNAMIC_BUFFER=y
+CONFIG_MBEDTLS_DYNAMIC_FREE_CONFIG_DATA=y
+CONFIG_MBEDTLS_DYNAMIC_FREE_CA_CERT=y
+CONFIG_MBEDTLS_CERTIFICATE_BUNDLE=y
+CONFIG_MBEDTLS_CERTIFICATE_BUNDLE_DEFAULT_CMN=y
+
+# ---- web server: room for the settings form + OTA ----
+CONFIG_HTTPD_MAX_REQ_HDR_LEN=1024
+CONFIG_HTTPD_MAX_URI_LEN=512
+
+# ---- safe updates ----
+# A new over-the-air update must run for a minute (see main.c) before it is kept; if it
+# crashes first, the bootloader rolls back to the previous firmware on its own.
+CONFIG_BOOTLOADER_APP_ROLLBACK_ENABLE=y
