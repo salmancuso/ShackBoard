@@ -3,7 +3,8 @@
 # Usage, from the project folder:  sh test/run_tests.sh
 set -e
 cd "$(dirname "$0")/.."
-CFLAGS="-O1 -Wall -Wno-unused-function -D_GNU_SOURCE -Itest/stub -Imain"
+# CHANGED 2026-12-16: newer gcc (GitHub's runner) refuses an undeclared function; make every compiler refuse it
+CFLAGS="-O1 -Wall -Wno-unused-function -Werror=implicit-function-declaration -D_GNU_SOURCE -Itest/stub -Imain"
 gcc $CFLAGS -o /tmp/psk_test test/psk_test.c && /tmp/psk_test
 # ADDED 2026-12-15: solar and geomagnetic, against saved NOAA answers in test/data/solar/
 gcc $CFLAGS -o /tmp/solar_test test/solar_test.c -lm && /tmp/solar_test

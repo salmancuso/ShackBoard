@@ -1,6 +1,7 @@
 #include "gfx.h"
 
 #include <math.h>
+#include <stdlib.h>   // ADDED 2026-12-16: abs() in gfx_line; newer gcc (GitHub's runner) refuses it undeclared
 #include <string.h>
 
 #include "board.h"
